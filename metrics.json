@@ -1,0 +1,3 @@
+{
+  "info": "Run src/train.py then src/evaluate.py to generate real metrics."
+}
